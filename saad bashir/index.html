@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript Mini App</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- CSS File -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container py-5">
+
+  <h1 class="text-center mb-5">JavaScript Mini Web App</h1>
+
+  <div class="row g-4">
+
+    <!-- Age to Days -->
+    <div class="col-md-6">
+      <div class="card p-4">
+        <h3>1. Age to Days Converter</h3>
+
+        <input type="number" id="age" class="form-control my-3" placeholder="Enter age">
+
+        <button class="btn btn-primary" onclick="convertAge()">
+          Convert
+        </button>
+
+        <div id="ageResult" class="result"></div>
+      </div>
+    </div>
+
+    <!-- Hours to Seconds -->
+    <div class="col-md-6">
+      <div class="card p-4">
+        <h3>2. Hours to Seconds</h3>
+
+        <input type="number" id="hours" class="form-control my-3" placeholder="Enter hours">
+
+        <button class="btn btn-success" onclick="convertHours()">
+          Convert
+        </button>
+
+        <div id="hourResult" class="result"></div>
+      </div>
+    </div>
+
+    <!-- Next Number -->
+    <div class="col-md-6">
+      <div class="card p-4">
+        <h3>3. Find Next Number</h3>
+
+        <input type="text" id="numberInput" class="form-control my-3" placeholder="Enter number">
+
+        <button class="btn btn-warning" onclick="findNext()">
+          Find
+        </button>
+
+        <div id="nextResult" class="result"></div>
+      </div>
+    </div>
+
+    <!-- Capitalize Name -->
+    <div class="col-md-6">
+      <div class="card p-4">
+        <h3>4. Capitalize Name</h3>
+
+        <input type="text" id="nameInput" class="form-control my-3" placeholder="Enter lowercase name">
+
+        <button class="btn btn-dark" onclick="capitalizeName()">
+          Convert
+        </button>
+
+        <div id="nameResult" class="result"></div>
+      </div>
+    </div>
+
+    <!-- BMI -->
+    <div class="col-md-6">
+      <div class="card p-4">
+        <h3>5. BMI Calculator</h3>
+
+        <input type="number" id="weight" class="form-control my-3" placeholder="Weight in KG">
+
+        <input type="number" id="height" class="form-control my-3" placeholder="Height in meters">
+
+        <button class="btn btn-danger" onclick="calculateBMI()">
+          Calculate
+        </button>
+
+        <div id="bmiResult" class="result"></div>
+      </div>
+    </div>
+
+    <!-- Random Array -->
+    <div class="col-md-6">
+      <div class="card p-4">
+        <h3>6. Random Array</h3>
+
+        <button class="btn btn-info" onclick="generateArray()">
+          Generate
+        </button>
+
+        <div id="arrayResult" class="result"></div>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+
+<!-- JavaScript -->
+<script src="script.js"></script>
+
+</body>
+</html>

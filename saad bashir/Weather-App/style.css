@@ -1,0 +1,87 @@
+body{
+
+  background:
+  linear-gradient(
+  to right,
+  #4facfe,
+  #00f2fe);
+
+  min-height:100vh;
+
+  font-family:
+  Arial,
+  Helvetica,
+  sans-serif;
+}
+
+.weather-card{
+
+  background:white;
+
+  padding:40px;
+
+  border-radius:20px;
+
+  max-width:500px;
+
+  box-shadow:
+  0 8px 20px
+  rgba(0,0,0,0.2);
+}
+
+h1{
+
+  font-weight:bold;
+
+  color:#0d6efd;
+}
+
+#temperature{
+
+  font-size:60px;
+
+  font-weight:bold;
+}
+
+#condition{
+
+  font-size:24px;
+
+  text-transform:capitalize;
+}
+
+p{
+
+  font-size:18px;
+}
+
+.navbar{
+
+  box-shadow:
+  0 4px 10px
+  rgba(0,0,0,0.2);
+}
+
+input{
+
+  height:50px;
+}
+
+button{
+
+  width:120px;
+}
+
+@media(max-width:576px){
+
+  .weather-card{
+
+    padding:25px;
+  }
+
+  #temperature{
+
+    font-size:45px;
+  }
+
+}
